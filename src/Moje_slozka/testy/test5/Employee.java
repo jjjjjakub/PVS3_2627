@@ -4,13 +4,14 @@ import java.util.Objects;
 import java.util.Queue;
 
 public class Employee {
-    private String name;
-    private int freeTime;
-    private int totalReward;
+    public String name;
+    public int freeTime;
+    public int totalReward;
 
     public Employee(String name, int freeTime) {
         this.name = name;
         this.freeTime = freeTime;
+        this.totalReward = 0;
     }
 
     @Override
